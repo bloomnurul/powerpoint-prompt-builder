@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+- Replaced the text wordmark with the approved bloomnurul logo in the header and footer.
+- Added the bloomnurul sprout as the browser tab icon.
+- Preserved prompt-generation logic and existing application functionality.
+
 ## 1.1.1
 - Added bloomnurul Free Use Licence v1.0 and brand protection terms.
 - Added responsive, theme-aware copyright footer with licence link and 2027 copyright year.
