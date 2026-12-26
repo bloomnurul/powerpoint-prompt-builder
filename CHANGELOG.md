@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1
+- Added bloomnurul Free Use Licence v1.0 and brand protection terms.
+- Added responsive, theme-aware copyright footer with licence link and 2027 copyright year.
+- Updated README with licensing summary and hosted application link.
+- Preserved prompt-generation logic and existing application functionality.
+
 ## 1.1.0
 - Added bloomnurul wordmark and approved Signature Light and Signature Obsidian themes.
 - Added persistent theme preference with graceful fallback when storage is unavailable.
