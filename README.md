@@ -1,4 +1,10 @@
-# bloomnurul | PowerPoint Prompt Builder
+# PowerPoint Prompt Builder
+
+Create structured, presentation-ready prompts for your preferred AI tool.
+
+[**Launch PowerPoint Prompt Builder →**](https://bloomnurul.github.io/powerpoint-prompt-builder/)
+
+Free to use. Free to share.
 
 Version 1.1.1 — Intelligent Simplicity.
 
