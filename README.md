@@ -6,7 +6,7 @@ Create structured, presentation-ready prompts for your preferred AI tool.
 
 Free to use. Free to share.
 
-Version 1.1.1 — Intelligent Simplicity.
+Version 1.1.2 — Intelligent Simplicity.
 
 A standalone, platform-neutral tool for generating task-specific PowerPoint creation prompts. Open `index.html` in a browser, complete relevant fields, choose a working approach, and copy or save the generated prompt. Paste it into your chosen AI platform and attach supporting files separately. The tool does not generate a PPTX itself.
 
